@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    
+}
+
+.header{
+    background-color: #EBF8FD;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    height: 50px;
+    background-image: url("../img/logo.png");
+    background-repeat: no-repeat;
+    background-position: 100px;
+
+}
+
+.logo{
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto
+    ;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    margin-right: 10px ;
+    margin-left: 10px;
+    font-family: "Roboto", sans-serif;
+}
+
+.avaliacao{
+    color: white;
+    background-color: #EA1C81;
+    border-radius: 15px;
+    padding-right: 15px;
+    padding-bottom: 7px; 
+    padding-left: 15px;
+    padding-top: 7px;
+}
+
+.avaliacao-{
+    color: white;
+    font-size: 12px;
+    background-color: #EA1C81;
+    border-radius: 15px;
+    padding-right: 20px;
+    padding-bottom: 12px; 
+    padding-left: 20px;
+    padding-top: 12px;
+    margin-top: 100px;
+}
+
+.botao_banner{
+    margin-bottom: 38px;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+H2{
+    color: #EA1C81;
+    font-family: "Roboto", sans-serif;
+    margin-top: 10px;
+    font-size: 36px;
+}
+
+h3{
+    color: #EA1C81;
+    font-family: "Roboto", sans-serif;
+}
+
+.banner{
+    background-color: #E1E5F7;
+    text-align: center;
+    padding-top: 50px;
+    height: 400px;
+    background-image: url("../img/banner\ \(1\).png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+/* CORPO */
+
+.bem-vindo{
+    background-color: white;
+    text-align: center;
+    padding-top: 50px;
+    height: 400px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+}
+
+.bemvindo{
+    color: #EA1C81;
+    font-family: "Roboto",'light';
+    font-size: 20px;
+    margin-top: 60px;
+    text-align: justify;
+}
+
+
+.fonte1{
+    color: #424E66;
+    font-family: "Roboto",'Regular';
+    font-size: 24px;
+    margin-bottom: 100px;
+    margin-top: 30px;
+    text-align: justify;
+    
+}
+
+.fonte2{
+    color: #475165;
+    font-family: "Roboto",'light';
+    font-size: 24px;
+    text-align: justify;
+}
+
+
+.beneficios{
+    background-color: #E1E5F7;
+    text-align: center;
+    padding-top: 50px;
+    height: 450px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.fonte3{
+    font-family:  "Roboto", sans-serif;
+    color: #424E66;
+    font-size: 20px;
+}
+
+.fonte4{
+    color: #EA1C81;
+    font-size: 27px;
+    text-transform: lowercase;
+}
+
+
+.beneficios2{
+    color: #EA1C81;
+    font-family: "Roboto",'Bold';
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.avaliacao-gratis{
+    background-color: white;
+    text-align: center;
+    padding-top: 50px;
+    height: 350px;
+    background-repeat: no-repeat;
+    background-image: url("../img/cachorro.png");
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.fonte3{
+    font-family: "Roboto",'light';
+    color: #424E66;
+    font-size: 20px;
+}
+
+.formulario{
+    font-size: 12px;
+    color: #424E66;
+    margin-right: 130px;
+    text-align: justify;
+
+}
+
+input{
+    background-color: white;
+    border-radius: 10px;
+    padding-right: 15px;
+    padding-bottom: 7px; 
+    padding-left: 15px;
+    
+}
+
+.botao{
+    color: white;
+    background-color: #EA1C81;
+    border-radius: 10px;
+    padding-right: 15px;
+    padding-bottom: 7px; 
+    padding-left: 15px;
+    padding-top: 7px;
+    margin-top: 20px;
+}
+
+h4{
+    font-family: "Roboto",'Bold';
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.rodape{
+    background-color: #EBF8FD;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.fonte5{
+    font-size: 11px;
+    color: #424E66;
+    margin-right: 10px;
+}
+
+.coluna1{
+    /* width: 50%; */
+    background-color: #EBF8FD;
+    width: 500px;
+    display: inline-block;
+}
+
+ .coluna2{
+    height: 100px;
+    width: 500px;
+    display: inline-block;
+    margin-left: auto;
+    margin-bottom: 60px;
+    margin-right: 100px;
+ }
+
+.coluna3{
+    background-color: #E1E5F7;
+    margin-right: 10px;
+    height: 300px;
+    width: 300px;
+    display: inline-block;
+    margin-left: 20px;
+}
